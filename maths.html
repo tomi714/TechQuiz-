@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta http-equiv="X-UA-Compatible" content="ie=edge" />
+    <title>HTML + CSS</title>
+    <link rel="stylesheet" href="styles.css" />
+    <script src="main.js"></script>
+  </head>
+  <body>
+    <div id="mainDiv">
+      <nav>
+        <ul>
+          <li><a href="index.html">home</a></li>
+          <li><a href="gk.html">General Knowledge</a></li>
+          <li><a href="coding.html">Coding</a></li>
+          <li><a href="science.html">Science</a></li>
+        </ul>
+      </nav>
+    </div>
+    <div id="qa">
+      <h2>1. Simplify the expression: 4a + 5b – 2a + 3b</h2>
+      <button onclick="correctAns()">2a + 8b</button>
+      <button onclick="wrongAns()">1a-7b</button>
+      <h2>2. What is the order of operations?</h2>
+      <button onclick="correctAns()">BODMAS/BIDMAS</button>
+      <button onclick="wrongAns()">BADMAS</button>
+      <h2>3. Calculate the value of the expression: -8+5(-3)-4</h2>
+      <button onclick="wrongAns()">24</button>
+      <button onclick="correctAns()">-27</button>
+      <h2>4. How many degrees is a right angle?</h2>
+      <button onclick="wrongAns()">180</button>
+      <button onclick="correctAns()">90</button>
+      <h2>5. What is the sum of 6 times 12?</h2>
+      <button onclick="correctAns()">72</button>
+      <button onclick="wrongAns()">89</button>
+    </div>
+  </body>
+</html>

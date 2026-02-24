@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta http-equiv="X-UA-Compatible" content="ie=edge" />
+    <title>HTML + CSS</title>
+    <link rel="stylesheet" href="styles.css" />
+    <script src="main.js"></script>
+  </head>
+  <body onload="WelcomeMessage()">
+    <div id="mainDiv">
+      <nav>
+        <ul>
+          <li><a href="gk.html">General Knowledge</a></li>
+          <li><a href="coding.html">Coding</a></li>
+          <li><a href="science.html">Science</a></li>
+          <li><a href="maths.html">Maths</a></li>
+        </ul>
+      </nav>
+      <div id="welcomeMessage"></div>
+    </div>
+    <div class="flex-container">
+      <div class="flex-item">
+        <img
+          src="https://m.media-amazon.com/images/I/51raPAhIGJL._h1_.png"
+          alt="GK"
+          width="300px"
+          height="250px"
+        />
+        <p>
+          GK stands for General Knowledge, which refers to a broad,,
+          non-specialized understanding of diverse topics acquired over time
+          through media, education, and life experiences, rather than formal
+          training. It covers subjects like current affairs, history, geography,
+          science, sports, and culture.
+        </p>
+        <button><a href="https://www.quizwise.com/">Start GK quiz</a></button>
+      </div>
+      <div class="flex-item">
+        <img
+          src="https://img.freepik.com/free-vector/maths-realistic-chalkboard-background_23-2148159115.jpg"
+          alt="Maths"
+          width="300px"
+          height="250px"
+        />
+        <p>
+          Mathematics is the study of numbers, structure, space, change, and
+          patterns, often described as the language of logic, measurement, and
+          reasoning. It involves using deductive reasoning to prove theorems
+          from established axioms. It serves as a fundamental tool in science,
+          engineering, finance, and daily life for understanding the world
+          through quantity and form.
+        </p>
+        <button>
+          <a href="https://www.mathopolis.com/questions/quizzes.php"
+            >Start Maths quiz</a
+          >
+        </button>
+      </div>
+      <div class="flex-item">
+        <img
+          src="https://img.freepik.com/free-vector/hand-drawn-science-education-background_23-2148499325.jpg"
+          alt="science"
+          width="300px"
+          height="250px"
+        />
+        <p>
+          Science is the systematic study and organized exploration of the
+          natural and physical world through observation, experimentation, and
+          evidence-based analysis. It acts as a process of discovery to
+          understand how the universe works, building knowledge that allows for
+          predictions, technological advancement, and deeper comprehension of
+          natural phenomena.
+        </p>
+        <button>
+          <a
+            href="https://www.pewresearch.org/science/quiz/science-knowledge-quiz/"
+            >Start science quiz</a
+          >
+        </button>
+      </div>
+    </div>
+  </body>
+</html>
